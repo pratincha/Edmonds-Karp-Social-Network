@@ -32,19 +32,4 @@ Edmonds–Karp repeatedly:
 Time Complexity:  
 **O(V * E²)**
 
----
-
-## 🌐 Social Network Context
-
-Nodes = People  
-Edges = Strength of influence (capacity)
-
-Example questions we can answer:
-- “How much influence can A send to F through the network?”
-- “Which edges limit influence propagation?”
-- “How does the network structure affect flow?”
-
----
-
-## 📌 Example Graph (Used in Code)
 
